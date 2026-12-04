@@ -4,7 +4,7 @@ export function montaInterface(){const d=document.createElement('div');d.innerHT
   <p class=kick>LINHA DO TEMPO · 1927 – 2026</p><h1>Planta de uma missão</h1><p class=sub>Uma viagem pelo rio da nossa história</p>
   <button id=rEmbarca disabled>Preparando a noite no rio…</button><div id=rBarra role=progressbar aria-label="Carregando a viagem" aria-valuemin=0 aria-valuemax=100 aria-valuenow=0><i></i></div>
   <button id=rExpIni class=rExp>Explorar a Luzeiro I<span>curiosidades do barco</span></button>
-  <small>Melhor com fone de ouvido e o som ligado. A voz que conta a história é a de um personagem inspirado em Leo Halliwell, não uma gravação histórica.</small></div>
+  <small>Melhor com fone de ouvido e o som ligado. A voz que conta a história é a de um personagem inspirado em Leo Halliwell, não uma gravação histórica.<a class="autor" href="https://www.instagram.com/frannciomar" target=_blank rel="noopener noreferrer" aria-label="Instagram de Franciomar Silva, criador desta aplicação (@frannciomar)" title="Abrir o Instagram @frannciomar"><svg class=igIco viewBox="0 0 24 24" aria-hidden=true><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle class=pt cx="17.2" cy="6.8" r="1.15"/></svg><span>Criado por <b>Franciomar Silva</b> · @frannciomar</span></a></small></div>
 <div id=rNegro></div>
 <div id=rLinha><div id=rFita></div><i id=rAgulha></i><span id=rRumo></span></div>
 <div id=rAno><b></b><span></span></div><div id=rLeg></div>

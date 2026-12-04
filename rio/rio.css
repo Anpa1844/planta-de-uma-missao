@@ -124,3 +124,10 @@ body.kiosk.hud #rBotoes>button{visibility:visible;pointer-events:auto}body.kiosk
 .igIco{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7}
 .igIco .pt{fill:currentColor;stroke:none}
 #rFim.on .cred .autor{pointer-events:auto}
+#rInicio small .autor{display:flex;width:max-content;max-width:100%;margin:10px auto 0;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:4px 14px;border:1px solid rgba(233,199,126,.28);border-radius:40px;color:#d8cfb4;font-size:12px;text-decoration:none;transition:border-color .3s,color .3s}
+#rInicio small .autor b{font-weight:600;color:#efe4c4}
+#rInicio small .autor:hover,#rInicio small .autor:focus-visible{border-color:var(--ouro);color:#fff3d4}
+#rInicio small .autor .igIco{width:17px;height:17px;fill:none;stroke:currentColor;overflow:visible}
+#rInicio small .autor .igIco .pt{fill:currentColor;stroke:none}
+@media (max-height:620px){#rInicio small{position:static;margin-top:16px}#rInicio{justify-content:safe center;overflow:auto}}
+@media (max-height:620px){#rInicio{padding-top:68px;padding-bottom:12px}#rInicio .chama{width:30px;height:58px;margin-bottom:8px;flex:none}#rInicio .kick{margin-bottom:8px}#rInicio h1{font-size:clamp(26px,5.2vh,36px);margin-bottom:8px}#rInicio p.sub{margin-bottom:14px;font-size:14px}#rEmbarca{padding:10px 34px;flex:none}#rInicio .rExp{margin-top:12px;flex:none}#rInicio small{margin-top:12px;font-size:11px}#rInicio small .autor{margin-top:6px}}
