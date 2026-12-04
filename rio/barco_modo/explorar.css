@@ -44,3 +44,13 @@ body.projeto .rot{display:none}body.projeto #eTitulo small{color:#cfe6ff}
 #eCarimbo>*{display:block;padding:3px 8px;border-top:1px solid rgba(255,255,255,.55)}#eCarimbo>*:first-child{border-top:0;font-size:12px;letter-spacing:.06em}#eCarimbo .ress{color:#ffd98a}#eCarimbo .vista{color:#9fe0ff}
 @media (max-width:640px){#eCarimbo{width:58vw;font-size:9.5px;bottom:max(150px,calc(env(safe-area-inset-bottom) + 140px))}#eEscala{bottom:max(150px,calc(env(safe-area-inset-bottom) + 140px))}.cota{font-size:10px}}
 body.rxAtivo .rot:not(.pt){opacity:.25}
+
+/* créditos do criador da aplicação */
+.autor{display:flex;align-items:center;gap:8px;min-height:36px;padding:4px 13px;border:1px solid rgba(233,199,126,.28);border-radius:40px;color:#d8cfb4;font-size:12px;line-height:1.2;text-decoration:none;background:rgba(14,12,9,.55);transition:border-color .3s,color .3s}
+.autor b{font-weight:600;color:#efe4c4}
+.autor:hover,.autor:focus-visible{border-color:#e9c77e;color:#fff3d4}
+.igIco{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7}
+.igIco .pt{fill:currentColor;stroke:none}
+.autorCarga{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);white-space:nowrap;background:none}
+.autorVista{position:fixed;z-index:12;top:max(12px,env(safe-area-inset-top));right:12px}
+@media (max-width:900px){.autorVista{width:40px;height:40px;min-height:0;padding:0;justify-content:center}.autorVista span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}

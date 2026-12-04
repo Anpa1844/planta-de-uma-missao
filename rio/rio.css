@@ -116,3 +116,11 @@ body.explora #rAuto{display:none}
 #rBotoes button:focus-visible{outline:2px solid var(--ouro);outline-offset:2px}
 body.kiosk #rBotoes{opacity:1;pointer-events:none}body.kiosk #rBotoes>button{visibility:hidden}body.kiosk #rBotoes>#rBtExp{visibility:visible;opacity:.55;pointer-events:auto}
 body.kiosk.hud #rBotoes>button{visibility:visible;pointer-events:auto}body.kiosk.hud #rBotoes>#rBtExp{opacity:1}
+
+/* créditos do criador da aplicação */
+#rFim .cred .autor{display:flex;width:max-content;max-width:100%;margin:8px auto 0;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:4px 14px;border:1px solid rgba(233,199,126,.28);border-radius:40px;color:#d8cfb4;font-size:12px;text-decoration:none;transition:border-color .3s,color .3s}
+#rFim .cred .autor b{font-weight:600;color:#efe4c4}
+#rFim .cred .autor:hover,#rFim .cred .autor:focus-visible{border-color:var(--ouro);color:#fff3d4}
+.igIco{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7}
+.igIco .pt{fill:currentColor;stroke:none}
+#rFim.on .cred .autor{pointer-events:auto}
